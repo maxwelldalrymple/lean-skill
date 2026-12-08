@@ -27,7 +27,7 @@ The whole setup (tool names and server instructions) is resent on every call. Re
    - The switch is account-wide and takes effect after the turn ends.
 3. A task needs a connector: turn on only that one (`enabled:true`) and say so in one line. Its tools work from the next turn.
 4. When that task is done, turn it back off.
-- **Local servers are parked too** (owner, 2026-12-08): ace-cnc, digitalocean and the 7 Craft apps were moved out of `~/.claude.json` into `~/.claude/mcp-servers-parked.json`.
+- **Local servers are parked too** : user-scope MCP servers are moved out of `~/.claude.json` into `~/.claude/mcp-servers-parked.json`.
   - To bring one back: `jq --slurpfile p ~/.claude/mcp-servers-parked.json '.mcpServers[NAME]=$p[0][NAME]' ~/.claude.json`. Write to a temp file, then move it into place.
   - It loads in the next session. Tell the owner to start one.
   - Park it again when the task is done.
